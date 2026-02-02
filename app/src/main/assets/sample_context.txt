@@ -1,0 +1,50 @@
+<chunk_splitter>About Us
+Hexaware is a global technology and business process services company empowering enterprises to realize their digital value. Founded over 35 years ago, we operate with four bold strategies: Build (design and deliver digital products), Transform (achieve digital modernization at scale), Run (optimize IT efficiency and reduce costs), and Optimize (enhance business outcomes through process excellence). As of February 2025, we employ over 33,500 professionals across 31 countries, serve 52 customers in the $10M+ revenue category, and reported LTM revenue of $1.5Bn in Q3’25. We are certified under multiple ISO standards and assessed at CMMI Dev 2.0 Level 5.
+
+<chunk_splitter>Our Purpose, Vision & Values
+Our purpose is to create smiles through great people and technology. Our vision is to be the world’s most loved digital transformation partner. Our core values are: Put People First (happy employees drive better solutions), Create Customer Value (consistently exceed expectations), Innovate Relentlessly (push boundaries with emerging tech), Be Sustainable (embed ESG into all operations), and Come On In! (foster inclusion and psychological safety for all stakeholders).
+
+<chunk_splitter>Brand Recognition & Financial Growth
+According to Brand Finance India Report 2025, Hexaware debuted among the Top 25 Most Valuable IT Services Brands globally, with brand value growing from $367M in 2021 to $824M in 2025—a 124.5% increase over four years. This growth is attributed to our AI-first strategy, employee engagement, and client satisfaction. Hexaware is recognized as one of the fastest-growing IT brands worldwide.
+
+<chunk_splitter>Global Presence & Workforce
+Hexaware operates in 31 countries with 60 offices and 33,500+ professionals speaking 125 languages across 90 nationalities. Our workforce is 34.4% women. Revenue distribution: Americas (76%, 4,300+ employees), Europe (19%, 975+ employees), and Asia Pacific (5%, 28,200+ employees). Despite APAC having the largest headcount, it contributes the smallest revenue share, reflecting our global delivery model.
+
+<chunk_splitter>Employee Experience & Awards
+Hexaware prioritizes employee well-being and development. In 2025, we were named among the Top 50 Happy Companies to Work For (World HRD Congress), won ET Now’s Best Organisations for Women award, and earned dual honors at UBS Forums’ Future of Learning & Development Awards. Our Net Promoter Score is 26 points above industry median, with high ratings in Advocacy (6.33), Loyalty (6.37), Satisfaction (6.12), and Business Value (6.06).
+
+<chunk_splitter>Innovation & Idea Culture
+Through our Brainbox program, Hexawarians have planted 9,967 ideas, implemented 6,915, saved $228M in costs, and achieved 71% employee satisfaction. The program has engaged 20 patents. Innovation spans IoT, smart factories, AR/VR, supplier collaboration, and generative AI—areas where clients like HNI Corporation and Aon Plc highlight our partnership strength.
+
+<chunk_splitter>Sustainability & CSR
+Hexaware earned a Gold Medal from EcoVadis in 2025, placing in the top 5% globally (95th percentile). We spent INR 187.5 Mn on CSR initiatives benefiting 128,720 individuals. Focus areas include education, healthcare, skill development, women’s empowerment, rural development, environmental stewardship, and sports (including Olympic Gold Quest). Our 2024 Sustainability Report details ESG goals and policies.
+
+<chunk_splitter>Strategic Partnerships
+We maintain three partnership tiers: Strategic (sales/marketing investment), Vertical-focused (domain expertise), and Next-level (enterprise solutions). Key alliances include NVIDIA (Solution Advisor), Cohere (Teaming Agreement), and Replit. These enable co-innovation in AI, cloud, and developer platforms.
+
+<chunk_splitter>Industry Leadership & Analyst Recognition
+Hexaware is named a Leader in multiple ISG Provider Lens™ reports (Azure Managed Services, Snowflake, SAP S/4HANA, ServiceNow, Salesforce, Life Sciences). Gartner recognizes us in Mainframe Modernization, Gen AI Consulting (Emerging Leader, Aug 2025), and Insurance IT Services. We also feature in Whitelane’s #1 Customer Satisfaction ranking for Europe.
+
+<chunk_splitter>Client Testimonials
+Clients consistently praise Hexaware’s reliability and innovation. ARC’s CIO notes our role in strategic execution. HNI’s CDO highlights our resilience in complex digital transformations (IoT, Gen AI). Aon’s Global Head credits us for enabling global scalability. Freeport-McMoRan’s CIO values our ability to free internal resources for high-value work.
+
+<chunk_splitter>Services Portfolio
+Hexaware delivers end-to-end services across six pillars: Artificial Intelligence (Responsible AI, Gen AI, LLMOps), Cloud (transformation, migration, modernization), Data & Analytics (governance, monetization), Digital & Software (full lifecycle development), Digital IT Operations (AIOps, SecOps, automation), and Business Process Services (industry-specific BPO, IPA, CX).
+
+<chunk_splitter>Proprietary Platforms
+We leverage four flagship platforms: Amaze® (cloud transformation with automated assessment, landing zones, and replatforming), Tensai® (IT automation with 40%+ cost savings and 1,350+ bots), RapidX™ (application build/maintain/modernize with 300% release velocity), and Hexaware AgentVerse (560+ AI agents for CX, IT, and operations with built-in governance).
+
+<chunk_splitter>Client Impact – Banking & Payments
+For a leading payments provider, we built an AWS-based fraud prevention platform that verifies beneficiary names in real time, preventing 81% of related payment fraud across 170M accounts. For a Philippine bank, we enabled 99.9% uptime and 90% transaction digitalization. For US commercial insurers, mobile app ratings rose from 2.0 to 4.7 stars.
+
+<chunk_splitter>Client Impact – Healthcare & Life Sciences
+We co-engineered the world’s largest health cloud for a clinical research org, migrating 98% of workloads to Snowflake, reducing analytics time by 90%, and accelerating patient recruitment 3x. For a major children’s hospital, a tele-dermatology app cut diagnosis time from 5 months to under 3 hours, with 89% diagnostic accuracy matching in-person visits.
+
+<chunk_splitter>Client Impact – Manufacturing & Logistics
+For a US mining company, AI-driven predictive maintenance reduced TCO by 50% and saved $12M. For a furniture manufacturer, we launched 3 e-commerce sites in 51 days, boosting conversions 1.5x. A European logistics firm saw 30% lower transit loss and 40% testing cost reduction through automated operations systems.
+
+<chunk_splitter>Client Impact – Retail, Travel & Hospitality
+An American convenience chain saw 8x revenue growth via a mobile app with curbside pickup and geofencing. A travel tech firm migrated 7,500 customers to ServiceNow with $3.6M in savings. A hospitality brand deployed a touchless mobile key app across 500+ properties, achieving 4.5+ store ratings and 200K+ downloads.
+
+<chunk_splitter>AI & Automation Leadership
+Hexaware is named Best AI Engineering Partner (ET Making AI Work Awards 2025) and a Rising Star in Gen AI (ISG 2025). Our AgentVerse powers 560+ responsible AI agents. Use cases include 90% faster mortgage reviews, 3x contact resolution speed, and 95% operational cost cuts for wholesalers—demonstrating scalable, outcome-driven AI.

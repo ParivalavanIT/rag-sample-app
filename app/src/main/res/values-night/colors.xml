@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Semantic Colors (Dark Mode Overrides) -->
+    <color name="primary">#FFE600</color> <!-- Beam Yellow as Primary in Dark Mode -->
+    <color name="on_primary">#2E2E38</color> <!-- Charcoal Text -->
+    <color name="primary_container">#2E2E38</color>
+    <color name="on_primary_container">#FFE600</color>
+
+    <color name="secondary">#FFE600</color>
+    <color name="on_secondary">#2E2E38</color>
+    <color name="secondary_container">#464655</color>
+    <color name="on_secondary_container">#FFE600</color>
+
+    <color name="background">#000000</color> <!-- Deep Black or Dark Charcoal -->
+    <color name="on_background">#FFFFFF</color>
+
+    <color name="surface">#1A1A24</color> <!-- Very Dark Grey -->
+    <color name="on_surface">#FFFFFF</color>
+
+    <!-- Chat Bubbles -->
+    <color name="chat_bubble_user">#FFE600</color>
+    <color name="chat_bubble_user_text">#2E2E38</color>
+    <color name="chat_bubble_model">#2E2E38</color>
+    <color name="chat_bubble_model_text">#FFFFFF</color>
+</resources>

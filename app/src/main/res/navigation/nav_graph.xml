@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/catalogueFragment">
+
+
+    <fragment
+        android:id="@+id/downloadFragment"
+        android:name="com.google.ai.edge.samples.rag.DownloadFragment"
+        android:label="Download"
+        tools:layout="@layout/fragment_download">
+        <action
+            android:id="@+id/action_download_to_chat"
+            app:destination="@id/chatFragment"
+            app:popUpTo="@id/downloadFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+    
+    <fragment
+        android:id="@+id/chatFragment"
+        android:name="com.google.ai.edge.samples.rag.ChatFragment"
+        android:label="Chat"
+        tools:layout="@layout/fragment_chat">
+        <action
+            android:id="@+id/action_chat_to_catalogue"
+            app:destination="@id/catalogueFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/catalogueFragment"
+        android:name="com.google.ai.edge.samples.rag.CatalogueFragment"
+        android:label="Data Catalogue"
+        tools:layout="@layout/fragment_catalogue" />
+</navigation>
